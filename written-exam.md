@@ -27,6 +27,8 @@ Multiple versions of the exam may be issued in the same session (e.g., based on 
 
 The following topics are **NOT included** in the written exam:
 
+> **Note:** Section references follow the current lectures, linked in the [course profile](https://github.com/Distributed-IoT-Software-Arch-Course). Students who attended the course in previous academic years can also refer to these new contents, which are up to date.
+
 **Lecture 1 - Introduction to Cyber-Physical Systems and Internet of Things**
   - This Lecture is meant to be an introduction to the course and is not included directly as questions in the written exam. However, the concepts presented in this lecture may be useful to understand the context of the other lectures and should be studied for a better comprehension of the course topics.
      

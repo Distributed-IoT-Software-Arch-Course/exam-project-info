@@ -25,7 +25,7 @@ The exam consists of two components:
 2. **💻 Project** (details: [Project Requirements and Development](project-requirements-and-development.md) and [Project Evaluation](project-evaluation.md))
     - Individual or group work (up to 3/4 students).  
     - Design, development, documentation (GitHub repository), and oral discussion based on a list of proposed topics.  
-    - Score range: 0–30.  
+    - Score range: 0–32 (the 2 points above 30 are awarded at the teacher's discretion for particularly deserving work).  
     - Pass condition: score ≥ 18.
 
 **Final Grade Calculation:**
