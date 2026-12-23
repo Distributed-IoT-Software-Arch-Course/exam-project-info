@@ -17,9 +17,9 @@ This repository summarizes how the exam works. The information is organized in t
 The exam consists of two components:
 
 1. **📄 Written Exam** (details: [Written Exam](written-exam.md))
-    - Approximately 4 questions covering theoretical and design topics discussed in class.  
+    - 4–5 questions covering theoretical and design topics discussed in class.  
     - Duration: 2 hours.  
-    - Score range: 0–30.  
+    - Score range: 0–32 (the 2 points above 30 are awarded at the teacher's discretion for particularly deserving work).  
     - Pass condition: score ≥ 18.
 
 2. **💻 Project** (details: [Project Requirements and Development](project-requirements-and-development.md) and [Project Evaluation](project-evaluation.md))
